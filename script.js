@@ -19,7 +19,7 @@
   function displayTotalWordCount() {
     // Calculate word count for each section and accumulate the total
     const IntroductionCount = /*displayWordCount("Introduction_InText");*/ 0;
-    const AnalysisCount = displayWordCount("Analysis_InText");
+    const AnalysisCount = displayWordCount(/*"Analysis_InText"*/"content");
     // Calculate the sum of all selected sections
     const totalWordCount = IntroductionCount + AnalysisCount;
     // Display the total word count
