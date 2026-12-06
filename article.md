@@ -107,8 +107,14 @@ Sodium-ion batteries could be useful for satellites where reliability is priorit
 
  ### Conclusion {#conclusion}
 
-Overall, sodium-ion batteries are currently the most reasonable choice for small satellites. Their lower energy density is outweighed by their wider temperature tolerance and ability to be safely discharged to 0V [(Iwan et al., 2025)](#reference-list), making them reliable. Solid-state batteries are unlikely to be used within a few years, as their brittle nature and lower efficiency make them unsuitable where reliability matters most. Lithium-sulfur batteries with their high energy density have the possibility to change the standard in future, if the fast degradation can be fixed.
+ Overall, lithium-sulfur batteries are the most promising for the future: they could completely change the standard for small satellites, but fast degradation means they are not ready yet. As of today, sodium-ion batteries are the better option. Their lower energy density is outweighed by their wider temperature tolerance and ability to be safely discharged to 0V [(Iwan et al., 2025)](#reference-list), making them reliable. Solid-state batteries are unlikely to be used within a few years, as their brittle nature and lower efficiency make them unsuitable where reliability matters most.
+<!--
 
+v1
+ Overall, lithium-sulfur batteries are the most promising, with their high energy density have the possibility to change the standard in future, but currenly faces the challenge of fast degradation. sodium-ion batteries are currently the most reasonable choice for small satellites. Their lower energy density is outweighed by their wider temperature tolerance and ability to be safely discharged to 0V [(Iwan et al., 2025)](#reference-list), making them reliable. Solid-state batteries are unlikely to be used within a few years, as their brittle nature and lower efficiency make them unsuitable where reliability matters most.
+v2
+Overall, sodium-ion batteries are currently the most reasonable choice for small satellites. Their lower energy density is outweighed by their wider temperature tolerance and ability to be safely discharged to 0V [(Iwan et al., 2025)](#reference-list), making them reliable. Solid-state batteries are unlikely to be used within a few years, as their brittle nature and lower efficiency make them unsuitable where reliability matters most. Lithium-sulfur batteries with their high energy density have the possibility to change the standard in future, if the fast degradation can be fixed.
+-->
 <!--
  ### Reference list: {#reference-list}
  ---
