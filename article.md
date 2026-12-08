@@ -5,7 +5,7 @@
 ### Abstract: {#abstract}
 Small satellites face severe thermal swings and strict mass and volume limits [(Madey and Bazlmann, 1969)](#reference-list), whilst still using traditional liquid lithium-ion batteries [(Knap, Vestergaard and Stroe, 2020)](#reference-list). Lithium-ions travel through a liquid electrolyte when charging and discharging, see figure 1 [(Finkelstein et al., 2024)](#reference-list). This article discusses potentially new approaches to power small satellites using Solid State, Sodium-Ion and Lithium-Sulfur batteries. Solid-State Lithium-Ion Batteries are safer than lithium-ion batteries, using solid non-flammable electrolytes instead of flammable liquid electrolytes [(Mikolajczak et al., 2011)](#reference-list), but remain vulnerable to mechanical stress [(Bucci et al., 2018)](#reference-list). Sodium-Ion Batteries offer stronger thermal stability and safety [(Iwan et al., 2025)](#reference-list), though they suffer from lower capacity or energy density compared to lithium-ion cells [(Bača et al., 2025)](#reference-list). Lithium-Sulfur batteries are the most promising with higher theoretical capacity, reducing mass and launch costs  [(Li et al., 2024)](#reference-list). Though rapid degradation limits its lifespan [(Sawangphruk, 2025)](#reference-list). --->
 
-### Introduction: {#introduction}
+### Introduction {#introduction}
 At a simple level lithium-ion batteries release or store charge through a chemical process of moving lithium-ions back and forth through a liquid electrolyte. When a lithium atom gets released from the anode so does an electron. Electrons can't pass through the electrolyte so they are forced through a wire to reach the cathode. The lithium ion passes through the electrolyte to the cathode terminal and regains that electron, see Figure 1. The reverse happens when charging. [(Finkelstein et al., 2024)](#reference-list)
 
 <figure>
@@ -17,7 +17,7 @@ At a simple level lithium-ion batteries release or store charge through a chemic
 
 
 
-#### Disadvantages to lithium-ion batteries:
+#### Disadvantages to lithium-ion batteries
 
 Lithium-ion batteries may catch fire or potentially explode under extreme circumstances, such as being exposed to excessive heat, short-circuited, overcharged or physically damaged [(Mikolajczak et al., 2011)](#reference-list). Being outside its operating temperature could also shorten its lifespan [(Arsad et al., 2025)](#reference-list). Under normal use Lithium-ion batteries also have a limited lifespan [(Arsad et al., 2025)](#reference-list).
 
