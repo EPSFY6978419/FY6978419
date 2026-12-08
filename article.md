@@ -25,14 +25,14 @@ Lithium-ion batteries may catch fire or potentially explode under extreme circum
 
 <figure>
     <img src="fig2.webp"
-         alt="Figure 1"
+         alt="Figure 2"
          width="auto" height="400">
     <figcaption style="font-size: 10pt;"><strong>Figure 2.</strong> Composition of Earth's atmosphere (GeeksforGeeks, 2022).</figcaption>
 </figure>
 
 
 
-Small satellites tend to orbit in low Earth orbit (LEO) which is 180 - 2000km (see Figure 2) [(Riebeek, H. and Simmon, R., 2009)](#reference-list). This part of the orbital environment can have temperature swings **on satellites** from -150°C to 150°C [(Esha and Hausmann, 2023)](#reference-list). Satellites must use robust thermal management to keep the electronics and batteries within operating temperatures to prevent abnormal behaviour and damage. Using alternative batteries could widen thermal operating margins, reducing the effects of temperature swings on battery capacity and improving overall satellite reliability.
+Small satellites tend to orbit in low Earth orbit (LEO) which is 180 - 2000km (see Figure 2) [Riebeek and Simmon, 2009](#reference-list). This part of the orbital environment can have temperature swings **on satellites** from -150°C to 150°C [(Esha and Hausmann, 2023)](#reference-list). Satellites must use robust thermal management to keep the electronics and batteries within operating temperatures to prevent abnormal behaviour and damage. Using alternative batteries could widen thermal operating margins, reducing the effects of temperature swings on battery capacity and improving overall satellite reliability.
 
 ### Potential Battery Alternatives {#potential-battery-alternatives}
 
